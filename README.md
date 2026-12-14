@@ -2,13 +2,13 @@
 
 Dashboard satu halaman ini menjawab tiga pertanyaan. Bagaimana tingkat kemiskinan Jawa Tengah berubah sejak 2020? Di mana penduduk miskin tinggal? Kabupaten/kota mana yang memiliki persentase atau jumlah penduduk miskin tertinggi pada Maret 2024?
 
-**Link deployment Vercel** — [Isi dengan URL Production setelah deployment].
+**Link deployment Vercel** — [Buka dashboard](https://dashboard-kemiskinan-jateng.vercel.app/).
 
 ## Dataset
 
 Data bersumber dari Susenas yang diterbitkan BPS Provinsi Jawa Tengah dalam *Data dan Informasi Kemiskinan Provinsi Jawa Tengah 2020–2024*, 26 Maret 2025. Lampiran 1 memuat persentase penduduk miskin provinsi. Lampiran 1 dan 2 memuat jumlah serta komposisi menurut daerah tempat tinggal. Lampiran 9 memuat data 35 kabupaten/kota untuk Maret 2024. Angka yang ditampilkan pada grafik garis selalu berasal dari bulan Maret agar periode pengamatan konsisten. [Publikasi resmi BPS Jawa Tengah](https://jateng.bps.go.id/id/publication/2025/03/26/f4a6bac95f32e1ab4eee02a9/data-dan-informasi-kemiskinan-provinsi-jawa-tengah-2020-2024.html)
 
-Data yang digunakan tersimpan di [data/kemiskinan.js](data/kemiskinan.js). Kolom `ribu` menyatakan ribu jiwa. Kolom `persen` menyatakan persentase penduduk miskin terhadap seluruh penduduk pada wilayah tersebut.
+Data yang digunakan tersimpan di [kemiskinan.js](kemiskinan.js). Kolom `ribu` menyatakan ribu jiwa. Kolom `persen` menyatakan persentase penduduk miskin terhadap seluruh penduduk pada wilayah tersebut.
 
 ## Visualisasi
 
@@ -22,10 +22,10 @@ Data yang digunakan tersimpan di [data/kemiskinan.js](data/kemiskinan.js). Kolom
 
 1. Unduh atau klon repository, lalu buka `index.html` menggunakan browser.
 2. Gerakkan kursor atau ketuk grafik untuk melihat nilai. Ganti indikator pada grafik batang untuk membandingkan peringkat.
-3. Untuk deployment, letakkan isi proyek di root repository GitHub. Di Vercel, impor repository sebagai proyek baru, pilih preset **Other**, gunakan root proyek dengan `index.html`, kosongkan Build Command, lalu pilih **Deploy**. Salin URL Production yang bisa dibuka tanpa login ke bagian tautan di atas.
+3. Untuk deployment, letakkan isi proyek di root repository GitHub. Di Vercel, impor repository sebagai proyek baru, pilih preset **Other**, gunakan root proyek dengan `index.html`, kosongkan Build Command, lalu pilih **Deploy**. 
 
-Proyek menggunakan HTML, CSS, JavaScript, dan Chart.js 4.4.9. Berkas Chart.js dan font tersedia di dalam proyek sehingga halaman juga dapat dibuka secara lokal. Lisensi bawaan tersedia dalam folder `vendor/` dan `fonts/`.
+Proyek menggunakan HTML, CSS, JavaScript, dan Chart.js 4.4.9. Berkas Chart.js dan font tersedia di dalam proyek sehingga halaman juga dapat dibuka secara lokal. Lisensi bawaan tersedia di folder utama repository.
 
 ## Tampilan dashboard
 
-Tangkapan layar dari pengujian lokal tersedia dalam versi [desktop](docs/dashboard-desktop.png) dan [ponsel (emulasi browser)](docs/dashboard-smartphone.png).
+Tangkapan layar dari pengujian lokal tersedia dalam versi [desktop](dashboard-desktop.png) dan [ponsel (emulasi browser)](dashboard-smartphone.png).

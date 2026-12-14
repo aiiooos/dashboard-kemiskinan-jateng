@@ -1,6 +1,6 @@
-@font-face{font-family:"DM Sans";src:url("fonts/DMSans_400Regular.ttf") format("truetype");font-weight:400;font-display:swap}
-@font-face{font-family:"DM Sans";src:url("fonts/DMSans_700Bold.ttf") format("truetype");font-weight:700;font-display:swap}
-@font-face{font-family:"Playfair Display";src:url("fonts/PlayfairDisplay_400Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("DMSans_400Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("DMSans_700Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url("PlayfairDisplay_400Regular.ttf") format("truetype");font-weight:400;font-display:swap}
 :root{--paper:#f5f4ee;--panel:#fffefa;--ink:#182f29;--muted:#50625b;--green:#124c3c;--soft:#e1e2d7;--copper:#c57849}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "DM Sans",Arial,sans-serif}
