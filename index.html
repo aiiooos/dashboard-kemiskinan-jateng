@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tren kemiskinan Jawa Tengah serta perbandingan 35 kabupaten dan kota berdasarkan data Susenas BPS.">
+  <title>Kemiskinan di Jawa Tengah · Ruang Data</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/chart.umd.js"></script>
+  <script defer src="data/kemiskinan.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="cover">
+    <div class="wrap">
+      <nav aria-label="Navigasi utama">
+        <a class="brand" href="#ringkasan"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Ruang Data</a>
+        <div class="links"><a href="#grafik">Grafik</a><a href="#sumber">Sumber data</a></div>
+      </nav>
+      <section id="ringkasan" class="hero">
+        <div class="intro">
+          <p class="eyebrow"><span class="rule"></span>Statistik sosial</p>
+          <h1>Kemiskinan di<br>Jawa Tengah</h1>
+          <p class="deck">Tren provinsi sejak 2020 dan perbandingan 35 kabupaten/kota pada Maret 2024.</p>
+        </div>
+        <div class="headline">
+          <p>Penduduk miskin <span> / </span> Maret 2024</p>
+          <div class="big"><b id="headline-rate"></b><small>%</small></div>
+          <div class="change"><span aria-hidden="true">↘</span> <strong id="headline-change"></strong></div>
+        </div>
+      </section>
+    </div>
+  </header>
+  <main id="grafik" class="wrap">
+    <noscript>Aktifkan JavaScript untuk menampilkan grafik.</noscript>
+    <div class="top-grid">
+      <section class="card trend" aria-labelledby="judul-tren">
+        <div class="section-label"><span class="dot"></span>Perkembangan provinsi</div>
+        <h2 id="judul-tren">Tren tingkat kemiskinan</h2>
+        <p class="sub">Persentase penduduk miskin, setiap Maret 2020–2024</p>
+        <div class="plot line-plot"><canvas id="tren" role="img" aria-labelledby="judul-tren" aria-describedby="ringkas-tren"></canvas></div>
+        <p class="footnote" id="ringkas-tren"></p>
+      </section>
+      <section class="card composition" aria-labelledby="judul-pie">
+        <div class="section-label"><span class="dot copper"></span>Komposisi penduduk miskin</div>
+        <h2 id="judul-pie">Daerah tempat tinggal</h2>
+        <p class="sub">Bagian dari seluruh penduduk miskin, Maret 2024</p>
+        <div class="pie-layout">
+          <div class="plot pie-plot"><canvas id="komposisi" role="img" aria-labelledby="judul-pie" aria-describedby="rincian-pie"></canvas></div>
+          <dl id="rincian-pie" class="pie-key"></dl>
+        </div>
+        <p class="footnote">Total provinsi <strong id="total-jiwa"></strong> ribu jiwa.</p>
+      </section>
+    </div>
+    <section class="card ranking" aria-labelledby="judul-bar">
+      <div class="rank-intro">
+        <div class="section-label"><span class="dot"></span>Perbandingan wilayah</div>
+        <h2 id="judul-bar">Lima wilayah tertinggi</h2>
+        <p class="sub">Peringkat dari 35 kabupaten/kota, Maret 2024.</p>
+        <label for="indikator" class="select-label">Urutkan berdasarkan</label>
+        <select id="indikator"><option value="persen">Persentase penduduk miskin</option><option value="ribu">Jumlah penduduk miskin</option></select>
+        <p class="takeaway" id="ringkas-bar" aria-live="polite"></p>
+      </div>
+      <div class="bar-side">
+        <p id="satuan-bar" class="axis-label"></p>
+        <div class="plot bar-plot"><canvas id="peringkat" role="img" aria-labelledby="judul-bar" aria-describedby="ringkas-bar satuan-bar"></canvas></div>
+      </div>
+    </section>
+    <footer id="sumber">
+      <p><b>Sumber data</b><br>BPS Provinsi Jawa Tengah · Susenas Maret 2020–2024</p>
+      <a href="https://jateng.bps.go.id/id/publication/2025/03/26/f4a6bac95f32e1ab4eee02a9/data-dan-informasi-kemiskinan-provinsi-jawa-tengah-2020-2024.html" target="_blank" rel="noopener">Baca publikasi BPS ↗</a>
+    </footer>
+  </main>
+</body>
+</html>
